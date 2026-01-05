@@ -1,0 +1,11 @@
+[build]
+# Output directory for build artifacts
+# Default is "dist", but you can change it to whatever you want
+dist = "dist"
+
+# Don't inject scripts into HTML - just build the WASM/JS files
+# inject_scripts = false
+
+# You can also configure other build settings here
+# target = "wasm32-unknown-unknown"
+# release = false
