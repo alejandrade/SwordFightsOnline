@@ -1,0 +1,44 @@
+# Rust
+/target
+Cargo.lock
+
+# Trunk build output
+/dist
+*.wasm
+*.js
+*.wasm.map
+
+# IDE - RustRover / IntelliJ IDEA
+/.idea
+*.iml
+*.iws
+*.ipr
+out/
+
+# IDE - VS Code
+/.vscode
+
+# IDE - Rust Analyzer
+.rust-analyzer/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# Editor backups
+*.swp
+*.swo
+*~
+.#*
+
+# Debug files
+*.pdb
+
+# Logs
+*.log
